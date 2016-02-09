@@ -1,6 +1,6 @@
 # Process Centric Service
 
-Process Centric Service details with all the features that changes the state of various components of the application.This service is implemented in REST. It obtains data from Storage Service in `JSON` process it, changes it state and sends the respective output in `JSON` to the User Interface Service.
+Process Centric Service deals with all the features that changes the state of various components of the application.This service is implemented in REST. It obtains data from Storage Service in `JSON` process it, changes it state and sends the respective output in `JSON` to the User Interface Service.
 
 #### Structure
 

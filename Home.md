@@ -1,6 +1,6 @@
 # Process Centric Service
 
-Process Centric Service deals with all the features that changes the state of various components of the application.This service is implemented in REST. It obtains data from Storage Service in `JSON` process it, changes it state and sends the respective output in `JSON` to the User Interface Service.
+Process Centric Service deals with all the features that changes the state of various components of the application.This service is implemented with [RESTful APIs](https://github.com/introsde-final-project/process-centric-service/wiki/Supported-APIs). It obtains data from Storage Service in `JSON` process it, changes it state and sends the respective output in `JSON` to the User Interface Service.
 
 #### Structure
 
@@ -62,7 +62,7 @@ Contains description of the dependencies of a module, its published artifacts an
 
 #### Program Execution
 
-To Execute Client:
+To Execute:
 
 1. Open the terminal.
 

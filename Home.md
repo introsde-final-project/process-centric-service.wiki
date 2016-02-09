@@ -62,7 +62,7 @@ Contains description of the dependencies of a module, its published artifacts an
 
 #### Program Execution
 
-To Execute:
+To Execute Server:
 
 1. Open the terminal.
 
